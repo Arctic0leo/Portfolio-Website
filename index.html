@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Arctic0leo — Moksh Sabherwal</title>
+<meta name="description" content="Moksh Sabherwal (Arctic0leo) — CS&E student, coder, researcher." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-blobs" aria-hidden="true">
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+  <div class="blob blob4"></div>
+  <div class="blob blob5"></div>
+</div>
+<div class="glass-sheet" aria-hidden="true"></div>
+
+<div class="statusbar">
+  <div><span class="dot"></span>ARCTIC0LEO_OS <span style="color:var(--dim)">// STATUS: ONLINE</span></div>
+  <nav>
+    <a href="#about">about</a>
+    <a href="#stack">stack</a>
+    <a href="#projects">projects</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <div class="clock" id="clock">--:--:--</div>
+</div>
+
+<div class="wrap">
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow"><span class="bracket">[</span><span id="typewriter"></span><span class="boot-cursor"></span><span class="bracket">]</span></div>
+        <h1 class="name">Moksh Sabherwal<br><span class="accent">/ Arctic0leo</span></h1>
+        <p class="role-line">Computer Science student who ships <b>full projects</b>, not just demos — spanning web, Software Developement and the odd browser game.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View Projects →</a>
+          <a class="btn ghost" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="status-console">
+        <div class="console-head"><span><span class="dot"></span>SYSTEM.STATUS</span><span id="consoleUptime" class="console-uptime">00:00:00</span></div>
+        <div class="console-row"><span class="k">STATUS</span><span class="v accent">Available</span></div>
+        <div class="console-row"><span class="k">STACK</span><span class="v">Python · Java · JS · Flutter</span></div>
+        <div class="console-row"><span class="k">FOCUS</span><span class="v">Full-stack + Software Development</span></div>
+        <div class="console-row"><span class="k">BASED</span><span class="v">Delhi, IN</span></div>
+        <div class="console-row"><span class="k">SESSION</span><span class="v">Live</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker-wrap">
+    <div class="ticker" id="ticker"></div>
+  </div>
+
+  <section id="about">
+    <div class="sec-head"><span class="sec-num">01_ABOUT</span><span class="sec-line"></span></div>
+    <p class="about-lead">A nerdy guy who is happiest <em>elbow-deep in a PC</em>, shipping something new.</p>
+    <p class="about-body">I'm a Computer Science student who spends most of my time on my pc coding, researching, and figuring out how things work under the hood. My projects range from web apps to AI tools to small hardware experiments. I like taking an idea from a rough sketch to something people can actually open and use. When I'm not building, I'm probably deep in a game or hunting down a new rabbit hole to research.</p>
+  </section>
+
+  <section id="stack">
+    <div class="sec-head"><span class="sec-num">02_STACK</span><span class="sec-line"></span></div>
+    <div class="stack-grid" id="stackGrid"></div>
+  </section>
+
+  <section id="projects">
+    <div class="sec-head"><span class="sec-num">03_PROJECTS</span><span class="sec-line"></span></div>
+    <div class="proj-list" id="projList"></div>
+  </section>
+
+  <section id="contact">
+    <div class="sec-head"><span class="sec-num">04_CONTACT</span><span class="sec-line"></span></div>
+    <div class="contact-panel">
+      <div class="prompt">arctic@root:~$ open_channel</div>
+      <p class="contact-lead">Have a project, a role, or just want to talk tech — my inbox is open.</p>
+      <div class="contact-links" id="contactLinks"></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© <span id="year"></span> Moksh Sabherwal — built &amp; deployed from scratch</span>
+    <span>Delhi, IN</span>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
